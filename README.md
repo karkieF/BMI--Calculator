@@ -392,7 +392,7 @@ input {
 
 ```
 ## OUTPUT
-![alt text](image.png)
+[![alt text](image.png)](https://github.com/karkieF/BMI--Calculator/blob/main/README.md)
 ## HOW TO RUN
 
 1. Clone this repository:
